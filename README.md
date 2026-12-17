@@ -2,6 +2,8 @@
 
 **Your Garmin and Oura data, in one self-hosted dashboard — with optional AI access via MCP.**
 
+![Pulseboard demo using sample data to compare daily average heart rate from Garmin and Oura in response to “What was my heart rate last week?”](docs/pulseboard.gif)
+
 Pulseboard extends [garmin-grafana](https://github.com/arpanghosh8453/garmin-grafana) with optional Oura V2 synchronization, PostgreSQL, source-preserving measurements and Grafana dashboards. Use Garmin, Oura, or both. Your database and provider credentials stay on your own installation.
 
 ## Features
