@@ -1,9 +1,9 @@
-# Contributing to Garmin-Grafana
+# Contributing to Pulseboard
 
-Thank you for considering contributing to **Garmin-Grafana**! Your support helps enhance this open-source project.
+Thank you for considering contributing to **Pulseboard**! Your support helps enhance this open-source project.
 
 > [!IMPORTANT]
-This project is carefully built and maintained by humans, including the primary author, [@arpanghosh8453](https://github.com/arpanghosh8453). While you are welcome to use AI tools for convenience, please ensure you fully understand change and its impact before you submit. Because all pull requests are manually vetted, we kindly ask that you thoroughly test your build before opening a PR. Reviewing broken or poorly understood AI-generated code takes significant time, so your effort in providing high-quality, tested contributions is deeply appreciated!
+This project is carefully built and maintained by humans, and builds on Garmin-Grafana by [@arpanghosh8453](https://github.com/arpanghosh8453). While you are welcome to use AI tools for convenience, please ensure you fully understand change and its impact before you submit. Because all pull requests are manually vetted, we kindly ask that you thoroughly test your build before opening a PR. Reviewing broken or poorly understood AI-generated code takes significant time, so your effort in providing high-quality, tested contributions is deeply appreciated!
 
 ## Table of Contents
 
@@ -19,40 +19,12 @@ This project is carefully built and maintained by humans, including the primary 
 
 ## Getting Started
 
-To set up the project locally:
+Clone Pulseboard and use the [setup and validation guide](../docs/pulseboard.md).
 
-1. **Clone the repository:**
-
-   ```bash
-   git clone https://github.com/arpanghosh8453/garmin-grafana.git
-   cd garmin-grafana
-   ```
-2. **Install dependencies:**
-
-   Ensure you have Python 3.12+ and uv package manager installed. Then, install the required packages:
-
-   ```bash
-   uv sync --locked
-   ```
-
-   Alternatively, you can use the `pyproject.toml` file to install the dependencies with pip.  
-   
-3. **Configure environment variables:**
-
-   Create a `override-default-vars.env` file in the root directory and add necessary ENV variables (make sure to add this to the .gitignore file so you don't accidentally commit that file). You can also export the ENV varibles to the shell environment directly.  
-   
-4. **Set up external InfluxDB and Grafana with Containers**
-
-   You should deploy an external InfluxDB database and Grafana container for full test environment setup. This is important if you are adding now measurement or modifying an existing one.  
-   
-5. **Run the application:**
-
-   ```bash
-   uv run src/garmin_grafana/garmin_fetch.py
-   ```
-   
-   This should start fetching data from Garmin and populate your InfluxDB database.
-   
+```sh
+git clone https://github.com/dimitrovakulenko/oura-garmin-grafana-mcp.git
+cd oura-garmin-grafana-mcp
+```
 
 ## How to Contribute
 
@@ -95,7 +67,7 @@ Please maintain the existing code flow and check examples when implementing a si
 Understanding the repository layout:
 
 ```
-garmin-grafana/
+oura-garmin-grafana-mcp/
 ├── .github/               # GitHub-specific files (e.g., issue templates)
 ├── Extra/                 # Additional scripts and resources
 ├── Grafana_Dashboard/     # Pre-configured Grafana dashboards
@@ -114,8 +86,7 @@ garmin-grafana/
 
 Join our community to collaborate and seek assistance:
 
-* **Discussions:** Engage in project-related discussions on the [GitHub Discussions](https://github.com/arpanghosh8453/garmin-grafana/discussions) page.
-* **Issues:** Report bugs or suggest features via the [Issues](https://github.com/arpanghosh8453/garmin-grafana/issues) tab.
+* **Pulseboard:** Find the project on [GitHub](https://github.com/dimitrovakulenko/oura-garmin-grafana-mcp).
 * **Reddit:** Participate in conversations on [r/Garmin](https://www.reddit.com/r/Garmin)
 
 ## License
@@ -124,7 +95,7 @@ This project is licensed under the [BSD-3-Clause License](../LICENSE). By contri
 
 ---
 
-We appreciate your interest in contributing to Garmin-Grafana. Your efforts help make this project better for everyone!
+We appreciate your interest in contributing to Pulseboard. Your efforts help make this project better for everyone!
 
 ---
 
